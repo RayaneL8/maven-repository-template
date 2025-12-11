@@ -1,0 +1,10 @@
+.idea/*
+build/*
+*.iml
+out/*
+.gradle/*
+target/*
+/target/
+.settings
+.project
+.classpath
